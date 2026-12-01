@@ -1,188 +1,48 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080d1b">
-
-  <!-- Google Site Verification -->
-  <meta name="google-site-verification" content="mWU2WFauvjbIt5ZST6eEKN31CMT_ggomNJCG3_ErS8" />
-
-  <title>ARMIN CT | Game Center</title>
-  <meta name="description" content="ARMIN CT - مرکز بازی‌های آنلاین و سرگرمی">
-
-  <link rel="stylesheet" href="style.css">
+<meta name="google-site-verification" content="mWU2WFauvjbIt5ZST6eEKN31CMT_ggomNJCG3_ErS8">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#080d1b">
+<meta name="google-site-verification" content="mWU2WFauvjbIt5ZST6eEKN31CMT_ggomNJCG3_ErS8">
+<title>ARMIN CT | Game Center</title>
+<meta name="description" content="ARMIN CT - مرکز بازی‌های آنلاین و سرگرمی">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
 <header class="topbar">
-  <a class="brand" href="#home">
-    <span class="brand-icon">A</span>
-    ARMIN <span>CT</span>
-  </a>
-
-  <nav>
-    <a href="#home">خانه</a>
-    <a href="#games">بازی‌ها</a>
-    <a href="#about">درباره ما</a>
-  </nav>
-
-  <div class="online"><i></i> GAME CENTER</div>
+<a class="brand" href="#home"><span class="brand-icon">A</span> ARMIN <span>CT</span></a>
+<nav><a href="#home">خانه</a><a href="#games">بازی‌ها</a><a href="#about">درباره ما</a></nav>
+<div class="online"><i></i> GAME CENTER</div>
 </header>
-
 <main id="home">
-
-  <section class="hero">
-    <div class="hero-content">
-      <span class="eyebrow">WELCOME TO ARMIN CT</span>
-      <h1>دنیای بازی<br><span>از اینجا شروع می‌شود!</span></h1>
-      <p>بازی کن، رکورد بزن و مهارتت رو به چالش بکش.</p>
-      <a href="#games" class="main-btn">شروع بازی <span>←</span></a>
-    </div>
-
-    <div class="hero-art">
-      <div class="orbit orbit-one"></div>
-      <div class="orbit orbit-two"></div>
-      <div class="gamepad">🎮</div>
-      <div class="float f1">⚡</div>
-      <div class="float f2">🏆</div>
-      <div class="float f3">🎯</div>
-    </div>
-  </section>
-
-  <section class="stats">
-    <div><strong>06</strong><span>بازی جذاب</span></div>
-    <div><strong>∞</strong><span>لحظات سرگرمی</span></div>
-    <div><strong>100%</strong><span>رایگان</span></div>
-  </section>
-
-  <section class="games-section" id="games">
-
-    <div class="section-heading">
-      <div>
-        <span class="eyebrow">CHOOSE YOUR GAME</span>
-        <h2>بازی‌های <span>ما</span></h2>
-      </div>
-      <span class="game-count">06 GAMES</span>
-    </div>
-
-    <div class="games-grid">
-
-      <article class="game-card" onclick="openGame('rps')">
-        <div class="game-image purple">✊</div>
-        <div class="game-info">
-          <span>STRATEGY</span>
-          <h3>سنگ کاغذ قیچی</h3>
-          <p>کامپیوتر رو شکست بده!</p>
-          <button>بازی کن ←</button>
-        </div>
-      </article>
-
-      <article class="game-card" onclick="openGame('tic')">
-        <div class="game-image blue">⭕</div>
-        <div class="game-info">
-          <span>PUZZLE</span>
-          <h3>دوز</h3>
-          <p>سه علامت رو ردیف کن.</p>
-          <button>بازی کن ←</button>
-        </div>
-      </article>
-
-      <article class="game-card" onclick="openGame('snake')">
-        <div class="game-image green">🐍</div>
-        <div class="game-info">
-          <span>ARCADE</span>
-          <h3>مار</h3>
-          <p>بزرگ شو و رکورد بزن!</p>
-          <button>بازی کن ←</button>
-        </div>
-      </article>
-
-      <article class="game-card" onclick="openGame('memory')">
-        <div class="game-image pink">🧠</div>
-        <div class="game-info">
-          <span>MEMORY</span>
-          <h3>حافظه</h3>
-          <p>جفت کارت‌های مشابه رو پیدا کن.</p>
-          <button>بازی کن ←</button>
-        </div>
-      </article>
-
-      <article class="game-card" onclick="openGame('2048')">
-        <div class="game-image orange">🔢</div>
-        <div class="game-info">
-          <span>NUMBER</span>
-          <h3>2048</h3>
-          <p>اعداد رو ترکیب کن.</p>
-          <button>بازی کن ←</button>
-        </div>
-      </article>
-
-      <article class="game-card" onclick="openGame('reaction')">
-        <div class="game-image red">⚡</div>
-        <div class="game-info">
-          <span>SPEED</span>
-          <h3>سرعت واکنش</h3>
-          <p>سرعت عملت رو امتحان کن.</p>
-          <button>بازی کن ←</button>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <section id="game-area" class="game-area hidden">
-    <div class="game-top">
-      <button onclick="showHome()" class="back-btn">→ بازگشت به بازی‌ها</button>
-      <span id="game-label">ARMIN CT GAME</span>
-    </div>
-
-    <div id="game-content"></div>
-  </section>
-
-  <section class="about" id="about">
-    <span class="eyebrow">ABOUT US</span>
-    <h2>ساخته شده برای <span>سرگرمی</span></h2>
-    <p>ARMIN CT یک مرکز بازی آنلاین است که برای سرگرمی و رقابت ساخته شده.</p>
-    <div class="creator">
-      DESIGNED & CREATED BY <strong>ARMIN MOUSAVI</strong>
-    </div>
-  </section>
-
+<section class="hero">
+<div class="hero-content"><span class="eyebrow">WELCOME TO ARMIN CT</span>
+<h1>دنیای بازی<br><span>از اینجا شروع می‌شود!</span></h1>
+<p>بازی کن، رکورد بزن و مهارتت رو به چالش بکش.</p>
+<a href="#games" class="main-btn">شروع بازی <span>←</span></a></div>
+<div class="hero-art"><div class="orbit"></div><div class="orbit orbit-two"></div><div class="gamepad">🎮</div><div class="float f1">⚡</div><div class="float f2">🏆</div><div class="float f3">🎯</div></div>
+</section>
+<section class="stats"><div><strong>11</strong><span>بازی جذاب</span></div><div><strong>∞</strong><span>لحظات سرگرمی</span></div><div><strong>100%</strong><span>رایگان</span></div></section>
+<section class="games-section" id="games">
+<div class="section-heading"><div><span class="eyebrow">CHOOSE YOUR GAME</span><h2>بازی‌های <span>ما</span></h2></div><span class="game-count">11 GAMES</span></div>
+<div class="games-grid">
+<article class="game-card" onclick="openGame('rps')"><div class="game-image purple">✊</div><div class="game-info"><span>STRATEGY</span><h3>سنگ کاغذ قیچی</h3><p>کامپیوتر رو شکست بده!</p><button>بازی کن ←</button></div></article>
+<article class="game-card" onclick="openGame('tic')"><div class="game-image blue">⭕</div><div class="game-info"><span>PUZZLE</span><h3>دوز</h3><p>سه علامت رو ردیف کن.</p><button>بازی کن ←</button></div></article>
+<article class="game-card" onclick="openGame('snake')"><div class="game-image green">🐍</div><div class="game-info"><span>ARCADE</span><h3>مار</h3><p>بزرگ شو و رکورد بزن!</p><button>بازی کن ←</button></div></article>
+<article class="game-card" onclick="openGame('memory')"><div class="game-image pink">🧠</div><div class="game-info"><span>MEMORY</span><h3>حافظه</h3><p>جفت کارت‌های مشابه رو پیدا کن.</p><button>بازی کن ←</button></div></article>
+<article class="game-card" onclick="openGame('2048')"><div class="game-image orange">🔢</div><div class="game-info"><span>NUMBER</span><h3>2048</h3><p>اعداد رو ترکیب کن.</p><button>بازی کن ←</button></div></article>
+<article class="game-card" onclick="openGame('reaction')"><div class="game-image red">⚡</div><div class="game-info"><span>SPEED</span><h3>سرعت واکنش</h3><p>سرعت عملت رو امتحان کن.</p><button>بازی کن ←</button></div></article>
+<article class="game-card" onclick="openGame('space')"><div class="game-image space">🚀</div><div class="game-info"><span>ARCADE</span><h3>نبرد فضایی</h3><p>سفینه رو حرکت بده و شلیک کن.</p><button>بازی کن ←</button></div></article>
+<article class="game-card" onclick="openGame('flappy')"><div class="game-image bird">🐦</div><div class="game-info"><span>SKILL</span><h3>پرنده پروازکن</h3><p>با لمس صفحه از موانع عبور کن.</p><button>بازی کن ←</button></div></article>
+<article class="game-card" onclick="openGame('racing')"><div class="game-image racing">🏎️</div><div class="game-info"><span>RACING</span><h3>مسابقه ماشین</h3><p>از ماشین‌ها دوری کن و امتیاز بگیر.</p><button>بازی کن ←</button></div></article>
+<article class="game-card" onclick="openGame('breakout')"><div class="game-image breakout">🧱</div><div class="game-info"><span>ARCADE</span><h3>شکستن آجرها</h3><p>توپ رو هدایت کن و آجرها رو بشکن.</p><button>بازی کن ←</button></div></article>
+<article class="game-card" onclick="openGame('platform')"><div class="game-image platform">🏃</div><div class="game-info"><span>ADVENTURE</span><h3>ماجراجویی سکویی</h3><p>بپر، سکه جمع کن و به مقصد برس.</p><button>بازی کن ←</button></div></article>
+</div></section>
+<section id="game-area" class="game-area hidden"><div class="game-top"><button onclick="showHome()" class="back-btn">→ بازگشت به بازی‌ها</button><span id="game-label">ARMIN CT GAME</span></div><div id="game-content"></div></section>
+<section class="about" id="about"><span class="eyebrow">ABOUT US</span><h2>ساخته شده برای <span>سرگرمی</span></h2><p>ARMIN CT یک مرکز بازی آنلاین است که برای سرگرمی و رقابت ساخته شده.</p><div class="creator">DESIGNED & CREATED BY <strong>ARMIN MOUSAVI</strong></div></section>
 </main>
-
-<footer>
-
-  <div class="footer-brand">
-    <div class="brand">ARMIN <span>CT</span></div>
-    <p>دنیای بازی و سرگرمی</p>
-  </div>
-
-  <div class="our-websites">
-    <h3>🌐 سایت‌های ما</h3>
-
-    <a href="https://arminct2026.github.io/armin-space/"
-       target="_blank" rel="noopener noreferrer">
-      🚀 ARMIN SPACE
-    </a>
-
-    <a href="https://arminct2026.github.io/armin-what-if/"
-       target="_blank" rel="noopener noreferrer">
-      🔬 ARMIN WHAT IF
-    </a>
-  </div>
-
-  <div class="footer-copy">
-    <p>© 2026 ARMIN CT</p>
-    <p>All Rights Reserved</p>
-    <a href="#home">بازگشت به بالا ↑</a>
-  </div>
-
-</footer>
-
+<footer><div class="footer-brand"><div class="brand">ARMIN <span>CT</span></div><p>دنیای بازی و سرگرمی</p></div><div class="our-websites"><h3>🌐 سایت‌های ما</h3><a href="https://arminct2026.github.io/armin-space/" target="_blank" rel="noopener noreferrer">🚀 ARMIN SPACE</a><a href="https://arminct2026.github.io/armin-what-if/" target="_blank" rel="noopener noreferrer">🔬 ARMIN WHAT IF</a></div><div class="footer-copy"><p>© 2026 ARMIN CT</p><p>All Rights Reserved</p><a href="#home">بازگشت به بالا ↑</a></div></footer>
 <script src="script.js"></script>
-
-</body>
-</html>
+</body></html>
